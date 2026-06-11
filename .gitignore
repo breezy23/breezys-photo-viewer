@@ -1,0 +1,5 @@
+# Ignore build and library
+build/*
+
+# Ignore executables
+bin/*
